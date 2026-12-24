@@ -7,7 +7,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .shell { min-height: 100vh; }
 .page { max-width: 1320px; margin: 0 auto; padding: 24px 24px 120px; }
-.mt-18 { margin-top: 18px; } 
+.mt-18 { margin-top: 18px; }  
 
 /* Brand */
 .brand { display: inline-flex; align-items: center; gap: 12px; background: none; border: 0; padding: 0 12px; cursor: pointer; }
